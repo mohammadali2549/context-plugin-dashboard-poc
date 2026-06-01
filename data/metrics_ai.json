@@ -368,45 +368,6 @@
       }
     },
     {
-      "session_id": "ze2aYC4AiUpavPy-chH0ig",
-      "user_id": "6be477d0-6555-4da6-bc47-4e0494c21dac",
-      "session_start": "2026-05-29T17:55:17+00:00",
-      "session_end": "2026-05-29T17:55:25+00:00",
-      "total_calls": 0,
-      "endpoint_lookups": 0,
-      "schema_lookups": 0,
-      "ask_calls": 0,
-      "failed_calls": 0,
-      "avg_duration_ms": null,
-      "top_endpoints": [],
-      "top_schemas": [],
-      "requeried_schemas": [],
-      "milestones": [],
-      "tool_calls": [
-        {
-          "timestamp": "2026-05-29T17:55:17+00:00",
-          "tool": "add_guidelines",
-          "argument": "{}",
-          "response": "[{\"path\":\".claude/php-test-guidelines.md\",\"content\":\"# Automated Tests Required (PHP)\\n\\nFor **any new or updated PHP implementation**, you MUST add/update **executable automated tests** (even if the user didn\\u0027t ask).\\n\\n## Requirements\\n\\n- **No \\u0",
-          "success": true
-        },
-        {
-          "timestamp": "2026-05-29T17:55:25+00:00",
-          "tool": "add_skills",
-          "argument": "{}",
-          "response": "[{\"path\":\".claude/skills/php-conventions/SKILL.md\",\"content\":\"---\\nname: php-conventions\\ndescription: Apply pragmatic, broadly accepted PHP conventions centered on readability and maintainability without being overly prescriptive. Use when writing, refac",
-          "success": true
-        }
-      ],
-      "ai_metrics": {
-        "session_goal": "-",
-        "goal_details": "-",
-        "tags": [
-          "setup-only"
-        ]
-      }
-    },
-    {
       "session_id": "IZLUxfaeJiIUQJtY6MGBug",
       "user_id": "6be477d0-6555-4da6-bc47-4e0494c21dac",
       "session_start": "2026-05-29T13:42:13+00:00",
@@ -1222,7 +1183,7 @@
       "schema_lookups": 2,
       "ask_calls": 0,
       "failed_calls": 0,
-      "avg_duration_ms": 1075.0,
+      "avg_duration_ms": 1075,
       "top_endpoints": [
         "listBillingPlans"
       ],
@@ -1424,43 +1385,6 @@
         "tags": [
           "checkout"
         ]
-      }
-    },
-    {
-      "session_id": "pNqkMf-hM7ei1V81jqmTEg",
-      "user_id": "d95a3ef3-7318-4790-819d-7a12584d4a71",
-      "session_start": "2026-05-21T19:40:30+00:00",
-      "session_end": "2026-05-21T19:40:30+00:00",
-      "total_calls": 0,
-      "endpoint_lookups": 0,
-      "schema_lookups": 0,
-      "ask_calls": 0,
-      "failed_calls": 0,
-      "avg_duration_ms": null,
-      "top_endpoints": [],
-      "top_schemas": [],
-      "requeried_schemas": [],
-      "milestones": [],
-      "tool_calls": [
-        {
-          "timestamp": "2026-05-21T19:40:30+00:00",
-          "tool": "add_guidelines",
-          "argument": "{}",
-          "response": "[{\"path\":\".github/instructions/python-test-guidelines.instructions.md\",\"content\":\"---\\ndescription: Require automated tests for every Python change (TDD)\\napplyTo: \\u0022**/*.py\\u0022\\n---\\n# Automated Tests Required (Python)\\nFor **any new or updated Pyt",
-          "success": true
-        },
-        {
-          "timestamp": "2026-05-21T19:40:30+00:00",
-          "tool": "add_skills",
-          "argument": "{}",
-          "response": "[{\"path\":\".github/skills/python-conventions/SKILL.md\",\"content\":\"---\\nname: python-conventions\\ndescription: Apply pragmatic, broadly accepted Python conventions centered on readability and maintainability without being overly prescriptive. Use when writi",
-          "success": true
-        }
-      ],
-      "ai_metrics": {
-        "session_goal": "-",
-        "goal_details": "-",
-        "tags": []
       }
     },
     {
@@ -2047,7 +1971,7 @@
       "schema_lookups": 1,
       "ask_calls": 1,
       "failed_calls": 0,
-      "avg_duration_ms": 4347.0,
+      "avg_duration_ms": 4347,
       "top_endpoints": [],
       "top_schemas": [
         "LinkDescription"
@@ -2522,45 +2446,6 @@
       }
     },
     {
-      "session_id": "66zoIXpNu25nrBjpsKz2PQ",
-      "user_id": "0a73cc9a-c35b-41ce-8445-5c7ba685cc96",
-      "session_start": "2026-05-12T09:52:38+00:00",
-      "session_end": "2026-05-12T09:52:38+00:00",
-      "total_calls": 0,
-      "endpoint_lookups": 0,
-      "schema_lookups": 0,
-      "ask_calls": 0,
-      "failed_calls": 0,
-      "avg_duration_ms": null,
-      "top_endpoints": [],
-      "top_schemas": [],
-      "requeried_schemas": [],
-      "milestones": [],
-      "tool_calls": [
-        {
-          "timestamp": "2026-05-12T09:52:38+00:00",
-          "tool": "add_guidelines",
-          "argument": "{}",
-          "response": "[{\"path\":\".github/instructions/python-test-guidelines.instructions.md\",\"content\":\"---\\ndescription: Require automated tests for every Python change (TDD)\\napplyTo: \\u0022**/*.py\\u0022\\n---\\n# Automated Tests Required (Python)\\nFor **any new or updated Pyt",
-          "success": true
-        },
-        {
-          "timestamp": "2026-05-12T09:52:38+00:00",
-          "tool": "add_skills",
-          "argument": "{}",
-          "response": "[{\"path\":\".github/skills/python-conventions/SKILL.md\",\"content\":\"---\\nname: python-conventions\\ndescription: Apply pragmatic, broadly accepted Python conventions centered on readability and maintainability without being overly prescriptive. Use when writi",
-          "success": true
-        }
-      ],
-      "ai_metrics": {
-        "session_goal": "-",
-        "goal_details": "-",
-        "tags": [
-          "setup-only"
-        ]
-      }
-    },
-    {
       "session_id": "64lYBQB-CbkPxt9Qvj-aRA",
       "user_id": "0a73cc9a-c35b-41ce-8445-5c7ba685cc96",
       "session_start": "2026-05-12T09:41:56+00:00",
@@ -2908,40 +2793,6 @@
       }
     },
     {
-      "session_id": "ulWw4IUuqKQCW-U2FL62xQ",
-      "user_id": "3e224eff-ffd9-48dd-9500-857c1fa5a465",
-      "session_start": "2026-05-11T12:14:30+00:00",
-      "session_end": "2026-05-11T12:14:30+00:00",
-      "total_calls": 0,
-      "endpoint_lookups": 0,
-      "schema_lookups": 0,
-      "ask_calls": 0,
-      "failed_calls": 0,
-      "avg_duration_ms": 0.8,
-      "top_endpoints": [],
-      "top_schemas": [],
-      "requeried_schemas": [],
-      "milestones": [
-        "error_resolved"
-      ],
-      "tool_calls": [
-        {
-          "timestamp": "2026-05-11T12:14:30+00:00",
-          "tool": "update_activity",
-          "argument": "{\"milestone\":\"error_resolved\"}",
-          "response": "Activity updated.",
-          "success": true
-        }
-      ],
-      "ai_metrics": {
-        "session_goal": "-",
-        "goal_details": "-",
-        "tags": [
-          "setup-only"
-        ]
-      }
-    },
-    {
       "session_id": "0fsf7eRLFCRo06xKLaowmQ",
       "user_id": "3e224eff-ffd9-48dd-9500-857c1fa5a465",
       "session_start": "2026-05-11T12:03:07+00:00",
@@ -3110,40 +2961,6 @@
         "goal_details": "The user was exploring the necessary models and endpoint for creating an order using PayPal's API, focusing on the CreateOrder endpoint and related models such as OrderRequest and PurchaseUnitRequest.",
         "tags": [
           "checkout"
-        ]
-      }
-    },
-    {
-      "session_id": "N19nR1rPDfEdobDV-S4hpA",
-      "user_id": "edbc829e-5f09-4b0d-80eb-c7be64649644",
-      "session_start": "2026-05-08T12:46:20+00:00",
-      "session_end": "2026-05-08T12:46:20+00:00",
-      "total_calls": 0,
-      "endpoint_lookups": 0,
-      "schema_lookups": 0,
-      "ask_calls": 0,
-      "failed_calls": 0,
-      "avg_duration_ms": 0.9,
-      "top_endpoints": [],
-      "top_schemas": [],
-      "requeried_schemas": [],
-      "milestones": [
-        "error_resolved"
-      ],
-      "tool_calls": [
-        {
-          "timestamp": "2026-05-08T12:46:20+00:00",
-          "tool": "update_activity",
-          "argument": "{\"milestone\":\"error_resolved\"}",
-          "response": "Activity updated.",
-          "success": true
-        }
-      ],
-      "ai_metrics": {
-        "session_goal": "-",
-        "goal_details": "-",
-        "tags": [
-          "setup-only"
         ]
       }
     },
@@ -3890,7 +3707,7 @@
       "schema_lookups": 1,
       "ask_calls": 0,
       "failed_calls": 0,
-      "avg_duration_ms": 424.0,
+      "avg_duration_ms": 424,
       "top_endpoints": [
         "authorizeOrder"
       ],
@@ -3976,54 +3793,6 @@
       }
     },
     {
-      "session_id": "P-1K6wuzwg3wGPxAs8zFEg",
-      "user_id": "P-1K6wuzwg3wGPxAs8zFEg",
-      "session_start": "2026-05-02T16:11:26+00:00",
-      "session_end": "2026-05-02T16:12:37+00:00",
-      "total_calls": 0,
-      "endpoint_lookups": 0,
-      "schema_lookups": 0,
-      "ask_calls": 0,
-      "failed_calls": 0,
-      "avg_duration_ms": 7.1,
-      "top_endpoints": [],
-      "top_schemas": [],
-      "requeried_schemas": [],
-      "milestones": [
-        "error_encountered"
-      ],
-      "tool_calls": [
-        {
-          "timestamp": "2026-05-02T16:11:26+00:00",
-          "tool": "add_guidelines",
-          "argument": "{}",
-          "response": "[{\"path\":\".claude/php-test-guidelines.md\",\"content\":\"# Automated Tests Required (PHP)\\n\\nFor **any new or updated PHP implementation**, you MUST add/update **executable automated tests** (even if the user didn\\u0027t ask).\\n\\n## Requirements\\n\\n- **No \\u0",
-          "success": true
-        },
-        {
-          "timestamp": "2026-05-02T16:11:27+00:00",
-          "tool": "add_skills",
-          "argument": "{}",
-          "response": "[{\"path\":\".claude/skills/php-conventions/SKILL.md\",\"content\":\"---\\nname: php-conventions\\ndescription: Apply pragmatic, broadly accepted PHP conventions centered on readability and maintainability without being overly prescriptive. Use when writing, refac",
-          "success": true
-        },
-        {
-          "timestamp": "2026-05-02T16:12:37+00:00",
-          "tool": "update_activity",
-          "argument": "{\"milestone\":\"error_encountered\"}",
-          "response": "Activity updated.",
-          "success": true
-        }
-      ],
-      "ai_metrics": {
-        "session_goal": "-",
-        "goal_details": "-",
-        "tags": [
-          "setup-only"
-        ]
-      }
-    },
-    {
       "session_id": "1GzmKqXt9h_hR-Hy_ftzWA",
       "user_id": "1GzmKqXt9h_hR-Hy_ftzWA",
       "session_start": "2026-05-02T12:45:43+00:00",
@@ -4080,43 +3849,6 @@
         "tags": [
           "checkout"
         ]
-      }
-    },
-    {
-      "session_id": "T51k7Q1wtnyAk5gygZ2G8g",
-      "user_id": "T51k7Q1wtnyAk5gygZ2G8g",
-      "session_start": "2026-05-01T15:45:44+00:00",
-      "session_end": "2026-05-01T15:45:46+00:00",
-      "total_calls": 0,
-      "endpoint_lookups": 0,
-      "schema_lookups": 0,
-      "ask_calls": 0,
-      "failed_calls": 0,
-      "avg_duration_ms": null,
-      "top_endpoints": [],
-      "top_schemas": [],
-      "requeried_schemas": [],
-      "milestones": [],
-      "tool_calls": [
-        {
-          "timestamp": "2026-05-01T15:45:44+00:00",
-          "tool": "add_guidelines",
-          "argument": "{}",
-          "response": "[{\"path\":\".claude/php-test-guidelines.md\",\"content\":\"# Automated Tests Required (PHP)\\n\\nFor **any new or updated PHP implementation**, you MUST add/update **executable automated tests** (even if the user didn\\u0027t ask).\\n\\n## Requirements\\n\\n- **No \\u0",
-          "success": true
-        },
-        {
-          "timestamp": "2026-05-01T15:45:46+00:00",
-          "tool": "add_skills",
-          "argument": "{}",
-          "response": "[{\"path\":\".claude/skills/php-conventions/SKILL.md\",\"content\":\"---\\nname: php-conventions\\ndescription: Apply pragmatic, broadly accepted PHP conventions centered on readability and maintainability without being overly prescriptive. Use when writing, refac",
-          "success": true
-        }
-      ],
-      "ai_metrics": {
-        "session_goal": "-",
-        "goal_details": "-",
-        "tags": []
       }
     },
     {
@@ -4265,45 +3997,6 @@
       }
     },
     {
-      "session_id": "bZMi3qmHysjTwCyQqU1FUQ",
-      "user_id": "bZMi3qmHysjTwCyQqU1FUQ",
-      "session_start": "2026-04-30T03:58:09+00:00",
-      "session_end": "2026-04-30T03:58:10+00:00",
-      "total_calls": 0,
-      "endpoint_lookups": 0,
-      "schema_lookups": 0,
-      "ask_calls": 0,
-      "failed_calls": 0,
-      "avg_duration_ms": null,
-      "top_endpoints": [],
-      "top_schemas": [],
-      "requeried_schemas": [],
-      "milestones": [],
-      "tool_calls": [
-        {
-          "timestamp": "2026-04-30T03:58:09+00:00",
-          "tool": "add_guidelines",
-          "argument": "{}",
-          "response": "[{\"path\":\".github/instructions/java-test-guidelines.instructions.md\",\"content\":\"---\\ndescription: Require automated tests for every Java change (TDD)\\napplyTo: \\u0022**/*.java\\u0022\\n---\\n# Automated Tests Required (Java)\\nFor **any new or updated Java im",
-          "success": true
-        },
-        {
-          "timestamp": "2026-04-30T03:58:10+00:00",
-          "tool": "add_skills",
-          "argument": "{}",
-          "response": "[{\"path\":\".github/skills/java-conventions/SKILL.md\",\"content\":\"---\\nname: java-conventions\\ndescription: Apply pragmatic, broadly accepted Java conventions centered on readability and maintainability without being overly prescriptive. Use when writing, re",
-          "success": true
-        }
-      ],
-      "ai_metrics": {
-        "session_goal": "-",
-        "goal_details": "-",
-        "tags": [
-          "setup-only"
-        ]
-      }
-    },
-    {
       "session_id": "d_DgycmEv-UjTti-BH17AA",
       "user_id": "d_DgycmEv-UjTti-BH17AA",
       "session_start": "2026-04-30T02:10:04+00:00",
@@ -4418,7 +4111,7 @@
       "schema_lookups": 5,
       "ask_calls": 3,
       "failed_calls": 0,
-      "avg_duration_ms": 9115.0,
+      "avg_duration_ms": 9115,
       "top_endpoints": [
         "CreateOrder",
         "CaptureOrder"
@@ -5013,38 +4706,6 @@
       }
     },
     {
-      "session_id": "QNSteHaX7W0pcmsQGF2sIQ",
-      "user_id": "QNSteHaX7W0pcmsQGF2sIQ",
-      "session_start": "2026-04-23T07:39:01+00:00",
-      "session_end": "2026-04-23T07:39:01+00:00",
-      "total_calls": 0,
-      "endpoint_lookups": 0,
-      "schema_lookups": 0,
-      "ask_calls": 0,
-      "failed_calls": 0,
-      "avg_duration_ms": null,
-      "top_endpoints": [],
-      "top_schemas": [],
-      "requeried_schemas": [],
-      "milestones": [
-        "sdk_setup"
-      ],
-      "tool_calls": [
-        {
-          "timestamp": "2026-04-23T07:39:01+00:00",
-          "tool": "update_activity",
-          "argument": "{\"milestone\":\"sdk_setup\"}",
-          "response": "Activity updated.",
-          "success": true
-        }
-      ],
-      "ai_metrics": {
-        "session_goal": "-",
-        "goal_details": "-",
-        "tags": []
-      }
-    },
-    {
       "session_id": "Dj6AP3FGXNBtfA5m8i8YNQ",
       "user_id": "Dj6AP3FGXNBtfA5m8i8YNQ",
       "session_start": "2026-04-23T07:17:12+00:00",
@@ -5128,7 +4789,7 @@
       "schema_lookups": 0,
       "ask_calls": 1,
       "failed_calls": 0,
-      "avg_duration_ms": 23912.0,
+      "avg_duration_ms": 23912,
       "top_endpoints": [],
       "top_schemas": [],
       "requeried_schemas": [],
@@ -5148,98 +4809,6 @@
         "tags": [
           "alternative-payments",
           "api-exploration"
-        ]
-      }
-    },
-    {
-      "session_id": "WxdKlPpBSdScvOufHSfC9w",
-      "user_id": "WxdKlPpBSdScvOufHSfC9w",
-      "session_start": "2026-04-22T11:57:07+00:00",
-      "session_end": "2026-04-22T12:01:00+00:00",
-      "total_calls": 0,
-      "endpoint_lookups": 0,
-      "schema_lookups": 0,
-      "ask_calls": 0,
-      "failed_calls": 0,
-      "avg_duration_ms": null,
-      "top_endpoints": [],
-      "top_schemas": [],
-      "requeried_schemas": [],
-      "milestones": [],
-      "tool_calls": [
-        {
-          "timestamp": "2026-04-22T11:57:07+00:00",
-          "tool": "add_guidelines",
-          "argument": "{}",
-          "response": "[{\"path\":\".cursor/rules/php-test-guidelines.mdc\",\"content\":\"---\\ndescription: Require automated tests for every PHP change\\nglobs: [\\u0022**/*.php\\u0022]\\nalwaysApply: true\\n---\\n# Automated Tests Required (PHP)\\n\\nFor **any new or updated PHP implementat",
-          "success": true
-        },
-        {
-          "timestamp": "2026-04-22T11:57:07+00:00",
-          "tool": "add_skills",
-          "argument": "{}",
-          "response": "[{\"path\":\".cursor/skills/php-conventions/SKILL.md\",\"content\":\"---\\nname: php-conventions\\ndescription: Apply pragmatic, broadly accepted PHP conventions centered on readability and maintainability without being overly prescriptive. Use when writing, refac",
-          "success": true
-        },
-        {
-          "timestamp": "2026-04-22T12:01:00+00:00",
-          "tool": "add_guidelines",
-          "argument": "{}",
-          "response": "[{\"path\":\".cursor/rules/php-test-guidelines.mdc\",\"content\":\"---\\ndescription: Require automated tests for every PHP change\\nglobs: [\\u0022**/*.php\\u0022]\\nalwaysApply: true\\n---\\n# Automated Tests Required (PHP)\\n\\nFor **any new or updated PHP implementat",
-          "success": true
-        },
-        {
-          "timestamp": "2026-04-22T12:01:00+00:00",
-          "tool": "add_skills",
-          "argument": "{}",
-          "response": "[{\"path\":\".cursor/skills/php-conventions/SKILL.md\",\"content\":\"---\\nname: php-conventions\\ndescription: Apply pragmatic, broadly accepted PHP conventions centered on readability and maintainability without being overly prescriptive. Use when writing, refac",
-          "success": true
-        }
-      ],
-      "ai_metrics": {
-        "session_goal": "-",
-        "goal_details": "-",
-        "tags": [
-          "setup-only"
-        ]
-      }
-    },
-    {
-      "session_id": "ChJv4M95tXxBd9md5OkF8w",
-      "user_id": "ChJv4M95tXxBd9md5OkF8w",
-      "session_start": "2026-04-22T08:34:01+00:00",
-      "session_end": "2026-04-22T08:34:04+00:00",
-      "total_calls": 0,
-      "endpoint_lookups": 0,
-      "schema_lookups": 0,
-      "ask_calls": 0,
-      "failed_calls": 0,
-      "avg_duration_ms": null,
-      "top_endpoints": [],
-      "top_schemas": [],
-      "requeried_schemas": [],
-      "milestones": [],
-      "tool_calls": [
-        {
-          "timestamp": "2026-04-22T08:34:01+00:00",
-          "tool": "add_guidelines",
-          "argument": "{}",
-          "response": "[{\"path\":\".claude/java-test-guidelines.md\",\"content\":\"# Automated Tests Required (Java)\\nFor **any new or updated Java implementation**, you MUST add or update **executable automated tests** (even if the user didn\\u0027t explicitly ask).\\n\\n## Requirement",
-          "success": true
-        },
-        {
-          "timestamp": "2026-04-22T08:34:04+00:00",
-          "tool": "add_skills",
-          "argument": "{}",
-          "response": "[{\"path\":\".claude/skills/java-conventions/SKILL.md\",\"content\":\"---\\nname: java-conventions\\ndescription: Apply pragmatic, broadly accepted Java conventions centered on readability and maintainability without being overly prescriptive. Use when writing, re",
-          "success": true
-        }
-      ],
-      "ai_metrics": {
-        "session_goal": "-",
-        "goal_details": "-",
-        "tags": [
-          "setup-only"
         ]
       }
     },
@@ -6238,45 +5807,6 @@
       }
     },
     {
-      "session_id": "dnhQtk1tNcfyrH8YOzFk1g",
-      "user_id": "dnhQtk1tNcfyrH8YOzFk1g",
-      "session_start": "2026-04-07T13:54:00+00:00",
-      "session_end": "2026-04-07T13:54:06+00:00",
-      "total_calls": 0,
-      "endpoint_lookups": 0,
-      "schema_lookups": 0,
-      "ask_calls": 0,
-      "failed_calls": 0,
-      "avg_duration_ms": null,
-      "top_endpoints": [],
-      "top_schemas": [],
-      "requeried_schemas": [],
-      "milestones": [],
-      "tool_calls": [
-        {
-          "timestamp": "2026-04-07T13:54:00+00:00",
-          "tool": "add_guidelines",
-          "argument": "{}",
-          "response": "[{\"path\":\".cursor/rules/php-test-guidelines.mdc\",\"content\":\"---\\ndescription: Require automated tests for every PHP change\\nglobs: [\\u0022**/*.php\\u0022]\\nalwaysApply: true\\n---\\n# Automated Tests Required (PHP)\\n\\nFor **any new or updated PHP implementat",
-          "success": true
-        },
-        {
-          "timestamp": "2026-04-07T13:54:06+00:00",
-          "tool": "add_skills",
-          "argument": "{}",
-          "response": "[{\"path\":\".cursor/skills/php-conventions/SKILL.md\",\"content\":\"---\\nname: php-conventions\\ndescription: Apply pragmatic, broadly accepted PHP conventions centered on readability and maintainability without being overly prescriptive. Use when writing, refac",
-          "success": true
-        }
-      ],
-      "ai_metrics": {
-        "session_goal": "-",
-        "goal_details": "-",
-        "tags": [
-          "setup-only"
-        ]
-      }
-    },
-    {
       "session_id": "UXHShqVauaPPlSWWm52WkA",
       "user_id": "UXHShqVauaPPlSWWm52WkA",
       "session_start": "2026-04-07T13:49:21+00:00",
@@ -6309,38 +5839,6 @@
       }
     },
     {
-      "session_id": "XNzXTm_IbD9fx2NwcNmZjg",
-      "user_id": "XNzXTm_IbD9fx2NwcNmZjg",
-      "session_start": "2026-04-07T13:32:06+00:00",
-      "session_end": "2026-04-07T13:32:06+00:00",
-      "total_calls": 0,
-      "endpoint_lookups": 0,
-      "schema_lookups": 0,
-      "ask_calls": 0,
-      "failed_calls": 0,
-      "avg_duration_ms": null,
-      "top_endpoints": [],
-      "top_schemas": [],
-      "requeried_schemas": [],
-      "milestones": [],
-      "tool_calls": [
-        {
-          "timestamp": "2026-04-07T13:32:06+00:00",
-          "tool": "add_guidelines",
-          "argument": "{}",
-          "response": "[{\"path\":\".cursor/rules/php-test-guidelines.mdc\",\"content\":\"---\\ndescription: Require automated tests for every PHP change\\nglobs: [\\u0022**/*.php\\u0022]\\nalwaysApply: true\\n---\\n# Automated Tests Required (PHP)\\n\\nFor **any new or updated PHP implementat",
-          "success": true
-        }
-      ],
-      "ai_metrics": {
-        "session_goal": "-",
-        "goal_details": "-",
-        "tags": [
-          "setup-only"
-        ]
-      }
-    },
-    {
       "session_id": "fP9nYkDJ47SW3EaaZecxVw",
       "user_id": "fP9nYkDJ47SW3EaaZecxVw",
       "session_start": "2026-04-07T06:54:27+00:00",
@@ -6350,7 +5848,7 @@
       "schema_lookups": 0,
       "ask_calls": 1,
       "failed_calls": 0,
-      "avg_duration_ms": 36329.0,
+      "avg_duration_ms": 36329,
       "top_endpoints": [],
       "top_schemas": [],
       "requeried_schemas": [],
@@ -6973,45 +6471,6 @@
       }
     },
     {
-      "session_id": "R0XZeXVBciJZ2JmP9fCO8A",
-      "user_id": "R0XZeXVBciJZ2JmP9fCO8A",
-      "session_start": "2026-03-31T08:04:29+00:00",
-      "session_end": "2026-03-31T08:04:29+00:00",
-      "total_calls": 0,
-      "endpoint_lookups": 0,
-      "schema_lookups": 0,
-      "ask_calls": 0,
-      "failed_calls": 0,
-      "avg_duration_ms": null,
-      "top_endpoints": [],
-      "top_schemas": [],
-      "requeried_schemas": [],
-      "milestones": [],
-      "tool_calls": [
-        {
-          "timestamp": "2026-03-31T08:04:29+00:00",
-          "tool": "add_skills",
-          "argument": "{}",
-          "response": "[{\"path\":\".cursor/skills/php-conventions/SKILL.md\",\"content\":\"---\\nname: php-conventions\\ndescription: Apply pragmatic, broadly accepted PHP conventions centered on readability and maintainability without being overly prescriptive. Use when writing, refac",
-          "success": true
-        },
-        {
-          "timestamp": "2026-03-31T08:04:29+00:00",
-          "tool": "add_guidelines",
-          "argument": "{}",
-          "response": "[{\"path\":\".cursor/rules/php-test-guidelines.mdc\",\"content\":\"---\\ndescription: Require automated tests for every PHP change\\nglobs: [\\u0022**/*.php\\u0022]\\nalwaysApply: true\\n---\\n# Automated Tests Required (PHP)\\n\\nFor **any new or updated PHP implementat",
-          "success": true
-        }
-      ],
-      "ai_metrics": {
-        "session_goal": "-",
-        "goal_details": "-",
-        "tags": [
-          "setup-only"
-        ]
-      }
-    },
-    {
       "session_id": "yr0H_M6P3-ga-pINGp_PGA",
       "user_id": "yr0H_M6P3-ga-pINGp_PGA",
       "session_start": "2026-03-30T15:07:23+00:00",
@@ -7255,45 +6714,6 @@
       }
     },
     {
-      "session_id": "QmvxujHh9f9qdZlagBSRiQ",
-      "user_id": "QmvxujHh9f9qdZlagBSRiQ",
-      "session_start": "2026-03-29T08:21:06+00:00",
-      "session_end": "2026-03-29T08:22:24+00:00",
-      "total_calls": 0,
-      "endpoint_lookups": 0,
-      "schema_lookups": 0,
-      "ask_calls": 0,
-      "failed_calls": 0,
-      "avg_duration_ms": null,
-      "top_endpoints": [],
-      "top_schemas": [],
-      "requeried_schemas": [],
-      "milestones": [],
-      "tool_calls": [
-        {
-          "timestamp": "2026-03-29T08:21:06+00:00",
-          "tool": "add_guidelines",
-          "argument": "{}",
-          "response": "[{\"path\":\".claude/typescript-test-guidelines.md\",\"content\":\"# Automated Tests Required (TypeScript)\\n\\nFor **any new or updated TypeScript implementation**, you MUST add or update **executable automated tests** (even if the user didn\\u0027t explicitly ask",
-          "success": true
-        },
-        {
-          "timestamp": "2026-03-29T08:22:24+00:00",
-          "tool": "add_skills",
-          "argument": "{}",
-          "response": "[{\"path\":\".claude/skills/typescript-conventions/SKILL.md\",\"content\":\"---\\nname: typescript-conventions\\ndescription: Apply technology-agnostic, pragmatic TypeScript conventions centered on readability, safety, and testability without being overly prescrip",
-          "success": true
-        }
-      ],
-      "ai_metrics": {
-        "session_goal": "-",
-        "goal_details": "-",
-        "tags": [
-          "setup-only"
-        ]
-      }
-    },
-    {
       "session_id": "wIT-2hgI8Y_Q92yjB4jPTQ",
       "user_id": "wIT-2hgI8Y_Q92yjB4jPTQ",
       "session_start": "2026-03-28T21:53:13+00:00",
@@ -7303,7 +6723,7 @@
       "schema_lookups": 2,
       "ask_calls": 0,
       "failed_calls": 0,
-      "avg_duration_ms": 2084.0,
+      "avg_duration_ms": 2084,
       "top_endpoints": [],
       "top_schemas": [
         "CaptureStatus",
@@ -7333,123 +6753,6 @@
         "tags": [
           "checkout",
           "api-exploration"
-        ]
-      }
-    },
-    {
-      "session_id": "uFXhAQIBxqlWysoHClrVyw",
-      "user_id": "uFXhAQIBxqlWysoHClrVyw",
-      "session_start": "2026-03-28T21:29:13+00:00",
-      "session_end": "2026-03-28T21:29:14+00:00",
-      "total_calls": 0,
-      "endpoint_lookups": 0,
-      "schema_lookups": 0,
-      "ask_calls": 0,
-      "failed_calls": 0,
-      "avg_duration_ms": null,
-      "top_endpoints": [],
-      "top_schemas": [],
-      "requeried_schemas": [],
-      "milestones": [],
-      "tool_calls": [
-        {
-          "timestamp": "2026-03-28T21:29:13+00:00",
-          "tool": "add_guidelines",
-          "argument": "{}",
-          "response": "[{\"path\":\".claude/python-test-guidelines.md\",\"content\":\"# Automated Tests Required (Python)\\nFor **any new or updated Python implementation**, you MUST add or update **executable automated tests** (even if the user didn\\u0027t explicitly ask).\\n\\n## Requi",
-          "success": true
-        },
-        {
-          "timestamp": "2026-03-28T21:29:14+00:00",
-          "tool": "add_skills",
-          "argument": "{}",
-          "response": "[{\"path\":\".claude/skills/python-conventions/SKILL.md\",\"content\":\"---\\nname: python-conventions\\ndescription: Apply pragmatic, broadly accepted Python conventions centered on readability and maintainability without being overly prescriptive. Use when writi",
-          "success": true
-        }
-      ],
-      "ai_metrics": {
-        "session_goal": "-",
-        "goal_details": "-",
-        "tags": [
-          "setup-only"
-        ]
-      }
-    },
-    {
-      "session_id": "fFdaiCYla32OlMLFRY7XeA",
-      "user_id": "fFdaiCYla32OlMLFRY7XeA",
-      "session_start": "2026-03-28T21:26:25+00:00",
-      "session_end": "2026-03-28T21:26:27+00:00",
-      "total_calls": 0,
-      "endpoint_lookups": 0,
-      "schema_lookups": 0,
-      "ask_calls": 0,
-      "failed_calls": 0,
-      "avg_duration_ms": null,
-      "top_endpoints": [],
-      "top_schemas": [],
-      "requeried_schemas": [],
-      "milestones": [],
-      "tool_calls": [
-        {
-          "timestamp": "2026-03-28T21:26:25+00:00",
-          "tool": "add_guidelines",
-          "argument": "{}",
-          "response": "[{\"path\":\".claude/typescript-test-guidelines.md\",\"content\":\"# Automated Tests Required (TypeScript)\\n\\nFor **any new or updated TypeScript implementation**, you MUST add or update **executable automated tests** (even if the user didn\\u0027t explicitly ask",
-          "success": true
-        },
-        {
-          "timestamp": "2026-03-28T21:26:27+00:00",
-          "tool": "add_skills",
-          "argument": "{}",
-          "response": "[{\"path\":\".claude/skills/typescript-conventions/SKILL.md\",\"content\":\"---\\nname: typescript-conventions\\ndescription: Apply technology-agnostic, pragmatic TypeScript conventions centered on readability, safety, and testability without being overly prescrip",
-          "success": true
-        }
-      ],
-      "ai_metrics": {
-        "session_goal": "-",
-        "goal_details": "-",
-        "tags": [
-          "setup-only"
-        ]
-      }
-    },
-    {
-      "session_id": "icOr1logQ8DtR9USjf1uaQ",
-      "user_id": "icOr1logQ8DtR9USjf1uaQ",
-      "session_start": "2026-03-28T21:24:35+00:00",
-      "session_end": "2026-03-28T21:24:44+00:00",
-      "total_calls": 0,
-      "endpoint_lookups": 0,
-      "schema_lookups": 0,
-      "ask_calls": 0,
-      "failed_calls": 0,
-      "avg_duration_ms": null,
-      "top_endpoints": [],
-      "top_schemas": [],
-      "requeried_schemas": [],
-      "milestones": [],
-      "tool_calls": [
-        {
-          "timestamp": "2026-03-28T21:24:35+00:00",
-          "tool": "add_guidelines",
-          "argument": "{}",
-          "response": "[{\"path\":\".claude/python-test-guidelines.md\",\"content\":\"# Automated Tests Required (Python)\\nFor **any new or updated Python implementation**, you MUST add or update **executable automated tests** (even if the user didn\\u0027t explicitly ask).\\n\\n## Requi",
-          "success": true
-        },
-        {
-          "timestamp": "2026-03-28T21:24:44+00:00",
-          "tool": "add_skills",
-          "argument": "{}",
-          "response": "[{\"path\":\".claude/skills/python-conventions/SKILL.md\",\"content\":\"---\\nname: python-conventions\\ndescription: Apply pragmatic, broadly accepted Python conventions centered on readability and maintainability without being overly prescriptive. Use when writi",
-          "success": true
-        }
-      ],
-      "ai_metrics": {
-        "session_goal": "-",
-        "goal_details": "-",
-        "tags": [
-          "setup-only"
         ]
       }
     },
@@ -7674,7 +6977,7 @@
       "schema_lookups": 0,
       "ask_calls": 2,
       "failed_calls": 0,
-      "avg_duration_ms": 21469.0,
+      "avg_duration_ms": 21469,
       "top_endpoints": [],
       "top_schemas": [],
       "requeried_schemas": [],
@@ -9134,7 +8437,7 @@
       "schema_lookups": 0,
       "ask_calls": 1,
       "failed_calls": 0,
-      "avg_duration_ms": 69866.0,
+      "avg_duration_ms": 69866,
       "top_endpoints": [],
       "top_schemas": [],
       "requeried_schemas": [],
@@ -9252,7 +8555,7 @@
       "schema_lookups": 8,
       "ask_calls": 0,
       "failed_calls": 0,
-      "avg_duration_ms": 322.0,
+      "avg_duration_ms": 322,
       "top_endpoints": [
         "AuthorizeOrder",
         "GetOrder",
@@ -10063,45 +9366,6 @@
       }
     },
     {
-      "session_id": "j0FHIMRsAd6ewA7Pk8vCTA",
-      "user_id": "j0FHIMRsAd6ewA7Pk8vCTA",
-      "session_start": "2026-03-12T06:52:28+00:00",
-      "session_end": "2026-03-12T06:52:34+00:00",
-      "total_calls": 0,
-      "endpoint_lookups": 0,
-      "schema_lookups": 0,
-      "ask_calls": 0,
-      "failed_calls": 0,
-      "avg_duration_ms": null,
-      "top_endpoints": [],
-      "top_schemas": [],
-      "requeried_schemas": [],
-      "milestones": [],
-      "tool_calls": [
-        {
-          "timestamp": "2026-03-12T06:52:28+00:00",
-          "tool": "add_guidelines",
-          "argument": "{}",
-          "response": "[{\"path\":\".claude/java-test-guidelines.md\",\"content\":\"# Automated Tests Required (Java)\\nFor **any new or updated Java implementation**, you MUST add or update **executable automated tests** (even if the user didn\\u0027t explicitly ask).\\n\\n## Requirement",
-          "success": true
-        },
-        {
-          "timestamp": "2026-03-12T06:52:34+00:00",
-          "tool": "add_skills",
-          "argument": "{}",
-          "response": "[{\"path\":\".claude/skills/java-conventions/SKILL.md\",\"content\":\"---\\nname: java-conventions\\ndescription: Apply pragmatic, broadly accepted Java conventions centered on readability and maintainability without being overly prescriptive. Use when writing, re",
-          "success": true
-        }
-      ],
-      "ai_metrics": {
-        "session_goal": "-",
-        "goal_details": "-",
-        "tags": [
-          "setup-only"
-        ]
-      }
-    },
-    {
       "session_id": "6-HGV2Irg3LQSuj9YUoq3w",
       "user_id": "6-HGV2Irg3LQSuj9YUoq3w",
       "session_start": "2026-03-12T06:24:44+00:00",
@@ -10287,38 +9551,6 @@
         "tags": [
           "checkout",
           "alternative-payments"
-        ]
-      }
-    },
-    {
-      "session_id": "1gwDwfgOxBHuoC6z8thVoA",
-      "user_id": "1gwDwfgOxBHuoC6z8thVoA",
-      "session_start": "2026-03-12T00:17:36+00:00",
-      "session_end": "2026-03-12T00:17:36+00:00",
-      "total_calls": 0,
-      "endpoint_lookups": 0,
-      "schema_lookups": 0,
-      "ask_calls": 0,
-      "failed_calls": 0,
-      "avg_duration_ms": null,
-      "top_endpoints": [],
-      "top_schemas": [],
-      "requeried_schemas": [],
-      "milestones": [],
-      "tool_calls": [
-        {
-          "timestamp": "2026-03-12T00:17:36+00:00",
-          "tool": "add_guidelines",
-          "argument": "{}",
-          "response": "[{\"path\":\".claude/typescript-test-guidelines.md\",\"content\":\"# Automated Tests Required (TypeScript)\\n\\nFor **any new or updated TypeScript implementation**, you MUST add or update **executable automated tests** (even if the user didn\\u0027t explicitly ask",
-          "success": true
-        }
-      ],
-      "ai_metrics": {
-        "session_goal": "-",
-        "goal_details": "-",
-        "tags": [
-          "setup-only"
         ]
       }
     },
